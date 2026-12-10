@@ -37,6 +37,12 @@ The course asks for 4 to 6 entries, at least one per student. Entries marked TOD
 
 **What we kept.** The notebook, with a MAE of 3,125 sat/tx on 2023 as the score to beat.
 
-## 4. TODO
+## 4. Final review of the project (Anselme)
+
+**Prompt (summary).** I asked the assistant to review the final branch, check that the notebooks reproduce the report numbers, and fix what it found: a wrong figure in the report, the AI audit entry, and the contributions file.
+
+**Constraints imposed.** Do not invent prompts or results; every figure must match a notebook output; the 2024 test set must stay untouched.
+
+**What we kept.** The corrected figure (68,676 instead of 68,677), the audit entry 5 and the updated contributions table.
 
 ## 5. TODO (optional)
