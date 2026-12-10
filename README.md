@@ -26,7 +26,7 @@ The linear regression planned in Week 1 (14 raw lags) was 71% worse than the bas
 | `notebooks/03_models.ipynb` | models compared on 2023, model selection |
 | `notebooks/04_final_test.ipynb` | single test on 2024 and error analysis |
 | `reports/` | figures and saved results |
-| `report/Report_Group_XX.pdf` | final report (`report.md` is its source) |
+| `report/Report_Group_01.pdf` | final report (`report.md` is its source) |
 | `ai_governance/` | `CONTRIBUTIONS.md`, `PROMPT_LOG.md`, `AI_AUDIT.md` |
 
 ## Run
