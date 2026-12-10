@@ -1,0 +1,7 @@
+{
+  "model": "Ridge, fee ratios + weekday, alpha=0.1",
+  "with_tx": false,
+  "alpha": 0.1,
+  "validation_mae": 2858.2,
+  "baseline_validation_mae": 3125.0
+}
