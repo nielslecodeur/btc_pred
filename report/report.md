@@ -51,7 +51,7 @@ The model is useful only if it has a smaller mean absolute error than "same as t
 
 **Baseline:** tomorrow's fee = today's fee. It needs no training and is hard to beat on a series that moves slowly most of the time.
 
-On the 2023 validation set (365 days): **MAE 3,125 sat/tx**, median absolute error 1,257 sat/tx, for a mean fee of 13,289 sat/tx. The 10 worst days produce 25% of the total error. The largest error is on 8 May 2023: the fee went from 68,677 to 109,477 sat (+59%) while the number of transactions fell by 7%. The baseline is always one day late: it misses the start of a spike, then misses again when fees fall back.
+On the 2023 validation set (365 days): **MAE 3,125 sat/tx**, median absolute error 1,257 sat/tx, for a mean fee of 13,289 sat/tx. The 10 worst days produce 25% of the total error. The largest error is on 8 May 2023: the fee went from 68,676 to 109,477 sat (+59%) while the number of transactions fell by 7%. The baseline is always one day late: it misses the start of a spike, then misses again when fees fall back.
 
 ## 5. Models and experiments (validation 2023)
 

@@ -24,9 +24,18 @@ The course asks for 4 to 6 entries, at least one per student. Entries marked TOD
 
 **What we kept.** Notebooks 03 and 04 and the report draft, after the corrections listed in `AI_AUDIT.md` (entries 2 to 4). Lesson: this prompt was too loose. The leakage problem in audit entry 3 would probably have been avoided by stating "never compute any metric on 2024 before the model is frozen" in the prompt.
 
-## 3. TODO: Anselme, baseline notebook
+## 3. Baseline notebook (Anselme)
 
-Prompt used for `02_baseline.ipynb`, with the constraints (for example: `prediction_sat = fee_lag_1_sat`, score only on 2023, hand check 8,000 / 7,500 / 500).
+**Prompt (reconstructed from memory, the original wording was not kept).** I asked the assistant to write `02_baseline.ipynb` from the Week 2 task list in `week2.md`: a "same as yesterday" baseline scored on the 2023 validation set, with a hand check and an analysis of the largest error.
+
+**Constraints imposed (as visible in the final notebook).**
+- `prediction_sat = fee_lag_1_sat`, nothing is trained.
+- Only the 2023 validation dates are scored, and 2024 stays untouched.
+- Hand check: prediction 8,000, actual 7,500, absolute error 500.
+- Leakage check: `fee_lag_1_sat` must equal the fee of the previous calendar day.
+- Report the MAE, the median absolute error and the share of the error due to the ten worst days.
+
+**What we kept.** The notebook, with a MAE of 3,125 sat/tx on 2023 as the score to beat.
 
 ## 4. TODO
 
