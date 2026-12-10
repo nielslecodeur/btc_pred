@@ -15,7 +15,7 @@ The pipeline is split into 4 modules. Each module has one owner who is responsib
 | --- | --- | --- | --- |
 | Final report: first draft, then final version | `report/report.md` | Anselme Audinos (final version), draft by Niels Hallgren | first draft committed by Niels on 10 Dec; Anselme finalises it |
 | Report as PDF | `report/Report_Group_01.pdf` | Anselme Audinos | regenerated from `report.md` |
-| Oral presentation slides (PowerPoint) | not in the repository | Anselme Audinos | to do |
+| Oral presentation slides (PowerPoint) | not in the repository | Anselme Audinos | done |
 
 ## Other work
 

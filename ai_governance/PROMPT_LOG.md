@@ -2,8 +2,6 @@
 
 The most important interactions with the LLM assistant. For each one: what we asked, which constraints we imposed (schema, assumptions, leakage guardrails), and what we kept.
 
-The course asks for 4 to 6 entries, at least one per student. Entries marked TODO must be filled with the real prompts we used.
-
 ## 1. Week 2 data preparation spec (Niels)
 
 **Prompt (summary).** The Week 2 task list (`week2.md`) was given as the instruction for the data preparation notebook. *(Niels: check this against what you actually sent and paste the real prompt.)*
@@ -44,5 +42,3 @@ The course asks for 4 to 6 entries, at least one per student. Entries marked TOD
 **Constraints imposed.** Do not invent prompts or results; every figure must match a notebook output; the 2024 test set must stay untouched.
 
 **What we kept.** The corrected figure (68,676 instead of 68,677), the audit entry 5 and the updated contributions table.
-
-## 5. TODO (optional)
